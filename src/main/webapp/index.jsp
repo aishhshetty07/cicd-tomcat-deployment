@@ -27,7 +27,7 @@
 </head>
 <body>
 
-    <h1>CI/CD Pipeline Project</h1>
+    <h1>Automated CI/CD Deployment Successful!</h1>
 
     <h2>Developed by Aishwarya S Shetty</h2>
 
